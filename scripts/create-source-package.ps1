@@ -1,5 +1,5 @@
 $version = (Get-Content manifest.json | ConvertFrom-Json).version
-$zipName = "github_social_icons-src-$version.zip"
+$zipName = "dev_profile_icons-src-$version.zip"
 
 if (Test-Path $zipName) {
     Remove-Item $zipName
@@ -8,6 +8,7 @@ if (Test-Path $zipName) {
 $entries = @(
     'docs/',
     'icons/',
+    'scripts/',
     'src/',
     'test/',
     'manifest.json',

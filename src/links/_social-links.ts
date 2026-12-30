@@ -34,6 +34,8 @@ export abstract class SocialLink {
             response.text().then((svg) => {
                 logger.log(`GotSvg: ${svg}`);
                 svgEl.innerHTML = svg;
+                // The outer SVG is already positioned by the page's icon class, so don't apply it twice
+                svgEl.firstElementChild?.removeAttribute('class');
             });
         });
         

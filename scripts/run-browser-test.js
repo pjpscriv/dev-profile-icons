@@ -21,7 +21,7 @@ const targetBrowser = BROWSER_TARGETS[target.toLowerCase()];
 const startUrl = `file:///${process.cwd().replace(/\\/g, '/')}/test/README.html`;
 
 // Construct the web-ext command
-const command = `web-ext run --source-dir ./dist/ --target ${targetBrowser} --start-url ${startUrl}`;
+const command = `web-ext run --source-dir ./dist/${target.toLowerCase()}/ --target ${targetBrowser} --start-url ${startUrl}`;
 
 // Execute the command
 spawn(command, { shell: true, stdio: 'inherit' });

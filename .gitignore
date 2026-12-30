@@ -7,3 +7,6 @@ dist
 
 # Generated test link page
 test/README.html
+
+# Claude Code
+.claude/

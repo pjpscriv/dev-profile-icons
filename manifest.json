@@ -1,11 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "GitHub Social Icons",
-  "version": "1.1.1",
-  "description": "Prettifies social links on GitHub profiles",
-  "permissions": [
-    "activeTab"
-  ],
+  "name": "Dev Profile Icons",
+  "version": "2.0.0",
+  "description": "Adds icons and tidy usernames to social links on developer profiles",
   "author": "pjpscriv", 
   "content_scripts": [
     {

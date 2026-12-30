@@ -1,22 +1,17 @@
 <h1>
-  <img width="32" height="32" src="https://github.com/pjpscriv/github-social-icons/blob/main/icons/icon_128.png?raw=true">
-  GitHub Social Icons
+  <img width="32" height="32" src="icons/icon_128.png">
+  Dev Profile Icons
 </h1>
 
 <p>
   <picture>
-    <a href="https://chromewebstore.google.com/detail/gmail-label-colorizer/ledidlccnpfooopagmkgihgibfbnbbnp">
-      <img src="https://img.shields.io/chrome-web-store/users/ledidlccnpfooopagmkgihgibfbnbbnp?style=flat-square&logo=google-chrome&logoColor=white&label=Chrome%20users&color=%234285F4" alt="Chrome Web Store">
-    </a>
-  </picture>
-  <picture>
-    <a href="https://addons.mozilla.org/en-GB/firefox/addon/github-social-icons/">
-      <img src="https://img.shields.io/amo/users/github-social-icons?style=flat-square&logo=firefox&logoColor=white&label=Firefox%20users&color=%23FF7139" alt="Firefox add-ons">
+    <a href="https://addons.mozilla.org/firefox/addon/2910927/">
+      <img src="https://img.shields.io/amo/users/2910927?style=flat-square&logo=firefox&logoColor=white&label=Firefox%20users&color=%23FF7139" alt="Firefox add-ons">
     </a>
   </picture>
 </p>
 
-This extension enhances GitHub profiles and Gist pages by prettifying unsupported social links. It replaces standard links with visually appealing icons, making it easier for users to identify social profiles.
+This extension prettifies the social links on developer profiles. It replaces generic links with recognisable icons and short usernames, making it easier to identify social profiles.
 
 ## Support
 
@@ -51,7 +46,7 @@ This extension enhances GitHub profiles and Gist pages by prettifying unsupporte
 
 **Considering Adding**
 
-- [ ] YouTube - *A few URL formats aren't supported e.g. https://github.com/ThePrimeagen*
+- [ ] YouTube - *A few URL formats aren't supported e.g. ThePrimeagen's profile*
 - [ ] Twitch - *Not supported when used in the main link*
 - [ ] Bilibili
 - [ ] Hubzilla
@@ -81,6 +76,18 @@ npm run test:chrome
 
 ```sh
 npm run package
+npm run package:src
+```
+
+`package` builds one zip for each browser. The Firefox build keeps the add-on ID so existing users get updates, and the Chrome build leaves it out.
+
+### Store listings
+
+The listing text is in [docs/description.md](docs/description.md). The icons and store images are generated from [docs/source](docs/source):
+
+```sh
+npm run images          # Render the icons and store images
+npm run images:capture  # Re-take the profile screenshots used in them
 ```
 
 ## Contributing
