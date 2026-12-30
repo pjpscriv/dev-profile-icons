@@ -5,6 +5,11 @@
 
 <p>
   <picture>
+    <a href="https://chromewebstore.google.com/detail/ledidlccnpfooopagmkgihgibfbnbbnp">
+      <img src="https://img.shields.io/badge/Chrome-in%20review-lightgrey?style=flat-square&logo=google-chrome&logoColor=white" alt="Chrome Web Store: in review">
+    </a>
+  </picture>
+  <picture>
     <a href="https://addons.mozilla.org/firefox/addon/2910927/">
       <img src="https://img.shields.io/amo/users/2910927?style=flat-square&logo=firefox&logoColor=white&label=Firefox%20users&color=%23FF7139" alt="Firefox add-ons">
     </a>

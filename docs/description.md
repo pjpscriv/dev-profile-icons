@@ -50,3 +50,11 @@ Supported sites:
 Privacy: Dev Profile Icons does not collect, use or share any user data.
 
 Dev Profile Icons is an independent project. It isn't affiliated with or endorsed by any of the sites it works with. All trademarks belong to their respective owners.
+
+## Image captions
+
+_For addons.mozilla.org, in this order._
+
+1. `Screen 1.png`: Adds icons and short usernames for more websites on your developer profile
+2. `Screen 2.png`: Swaps long URLs and generic link icons for the site's own icon and a username
+3. `Screen 3.png`: Currently supports 26 websites, feel free to request more!
