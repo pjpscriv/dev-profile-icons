@@ -1,6 +1,6 @@
 # Store listing
 
-> _Source of truth for the Chrome Web Store and addons.mozilla.org listings. The description is plain text with `•` bullets because the Chrome Web Store doesn't render Markdown._
+> _Source of truth for the Chrome Web Store and addons.mozilla.org listings. The description is plain text because the Chrome Web Store doesn't render Markdown. Don't list the supported sites in it: the Chrome Web Store rejected that as keyword spam._
 
 ## Name
 
@@ -16,36 +16,7 @@ Adds icons and tidy usernames to social links on developer profiles
 
 Dev Profile Icons makes social links on developer profiles easier to recognise. Links that would normally show a generic icon and a long URL get the site's own icon and a short, readable username instead.
 
-It only changes links to the sites listed below. There are no settings.
-
-Supported sites:
-
-• Behance
-• Codeberg
-• Dev.to
-• Discord
-• Docker Hub
-• Farcaster
-• Figma
-• Flickr
-• Gravatar
-• Itch.io
-• Linktree
-• Matrix
-• Medium
-• NuGet
-• Observable
-• OpenStreetMap
-• Pinterest
-• ResearchGate
-• Spotify
-• Stack Overflow
-• Steam
-• Tangled
-• Telegram
-• Threads
-• TikTok
-• Twitter
+It works with 26 popular coding, design, chat and social sites, and leaves all other links alone. The screenshots show which sites are supported. There are no settings.
 
 Privacy: Dev Profile Icons does not collect, use or share any user data.
 

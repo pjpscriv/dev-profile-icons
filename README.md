@@ -5,7 +5,7 @@
 
 <p>
   <picture>
-    <a href="https://chromewebstore.google.com/detail/ledidlccnpfooopagmkgihgibfbnbbnp">
+    <a href="https://chromewebstore.google.com/detail/hbkjlliakhijmmhdhmopnfmfmcbgnmje">
       <img src="https://img.shields.io/badge/Chrome-in%20review-lightgrey?style=flat-square&logo=google-chrome&logoColor=white" alt="Chrome Web Store: in review">
     </a>
   </picture>
